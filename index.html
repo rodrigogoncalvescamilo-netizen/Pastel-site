@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pastéis do Penedo - Os Melhores Pastéis de Maranguape</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        body { font-family: 'Poppins', sans-serif; }
+
+        .pastel-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+
+        .floating { animation: float 3s ease-in-out infinite; }
+
+        @keyframes float {
+
+            0%, 100% { transform: translateY(0px); }
+
+            50% { transform: translateY(-10px); }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="bg-gradient-to-br from-orange-50 to-yellow-50">
+
+    <!-- Header -->
+
+    <header class="bg-gradient-to-r from-orange-600 to-red-600 text-white shadow-lg">
+
+        <div class="container mx-auto px-4 py-6">
+
+            <div class="flex items-center justify-between">
+
+                <div class="flex items-center space-x-3">
+
+                    <div class="text-4xl">🥟</div>
+
+                    <div>
+
+                        <h1 class="text-3xl font-bold">Pastéis do Penedo</h1>
+
+                        <p class="text-orange-100">Penedo • Maranguape • Ceará</p>
+
+                    </div>
+
+                </div>
+
+                <div class="hidden md:block text-right">
+
+                    <p class="text-lg font-semibold">📱 (85) 9 9999-9999</p>
+
+                    <p class="text-orange-100">Delivery disponível!</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="py-16 text-center">
+
+        <div class="container mx-auto px-4">
+
+            <div class="floating mb-8">
+
+                <div class="text-8xl mb-4">🥟</div>
+
+            </div>
+
+            <h2 class="text-5xl font-bold text-gray-800 mb-4">Os Melhores Pastéis de Maranguape!</h2>
+
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+
+                Tradição e sabor que conquistam Penedo há anos. Pastéis fresquinhos, crocantes e recheados com muito amor!
+
+            </p>
+
+            <button onclick="scrollToMenu()" class="bg-gradient-to-r from-orange-500 to-red-500 text-white px-8 py-4 rounded-full text-lg font-semibold hover:from-orange-600 hover:to-red-600 transform hover:scale-105 transition-all duration-300 shadow-lg">
+
+                Ver Cardápio 🍽️
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Menu Section -->
+
+    <section id="menu" class="py-16 bg-white">
+
+        <div class="container mx-auto px-4">
+
+            <h3 class="text-4xl font-bold text-center text-gray-800 mb-12">Nossos Sabores Especiais</h3>
+
+            
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Pastel Misto -->
+
+                <div class="pastel-card bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-6 shadow-lg border border-orange-200">
+
+                    <div class="text-6xl text-center mb-4">🥟</div>
+
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 text-center">Pastel Misto</h4>
+
+                    <p class="text-gray-600 mb-4 text-center leading-relaxed">
+
+                        A combinação perfeita! Queijo derretido, presunto saboroso e temperos especiais que fazem a diferença. Uma explosão de sabores em cada mordida!
+
+                    </p>
+
+                    <div class="text-center">
+
+                        <p class="text-3xl font-bold text-orange-600 mb-4">R$ 8,00</p>
+
+                        <button onclick="showDetails('Misto')" class="w-full bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">
+
+                            Ver Mais Detalhes
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Pastel de Frango -->
+
+                <div class="pastel-card bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-6 shadow-lg border border-orange-200">
+
+                    <div class="text-6xl text-center mb-4">🐔</div>
+
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 text-center">Pastel de Frango</h4>
+
+                    <p class="text-gray-600 mb-4 text-center leading-relaxed">
+
+                        Frango desfiado temperado com nossa receita secreta, cebola refogada e temperos frescos. Suculento e irresistível!
+
+                    </p>
+
+                    <div class="text-center">
+
+                        <p class="text-3xl font-bold text-orange-600 mb-4">R$ 7,50</p>
+
+                        <button onclick="showDetails('Frango')" class="w-full bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">
+
+                            Ver Mais Detalhes
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Pastel de Queijo -->
+
+                <div class="pastel-card bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-6 shadow-lg border border-orange-200">
+
+                    <div class="text-6xl text-center mb-4">🧀</div>
+
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 text-center">Pastel de Queijo</h4>
+
+                    <p class="text-gray-600 mb-4 text-center leading-relaxed">
+
+                        Queijo mussarela de primeira qualidade que derrete na boca. Simples, clássico e sempre uma escolha certeira para quem ama queijo!
+
+                    </p>
+
+                    <div class="text-center">
+
+                        <p class="text-3xl font-bold text-orange-600 mb-4">R$ 6,50</p>
+
+                        <button onclick="showDetails('Queijo')" class="w-full bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">
+
+                            Ver Mais Detalhes
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Pastel de Carne -->
+
+                <div class="pastel-card bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-6 shadow-lg border border-orange-200">
+
+                    <div class="text-6xl text-center mb-4">🥩</div>
+
+                    <h4 class="text-2xl font-bold text-gray-800 mb-3 text-center">Pastel de Carne</h4>
+
+                    <p class="text-gray-600 mb-4 text-center leading-relaxed">
+
+                        Carne moída temperada com alho, cebola e nosso blend especial de temperos. Sabor tradicional que nunca sai de moda!
+
+                    </p>
+
+                    <div class="text-center">
+
+                        <p class="text-3xl font-bold text-orange-600 mb-4">R$ 8,50</p>
+
+                        <button onclick="showDetails('Carne')" class="w-full bg-orange-500 text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">
+
+                            Ver Mais Detalhes
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Details Modal -->
+
+    <div id="details-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+
+            <div class="p-8">
+
+                <div class="flex justify-between items-start mb-6">
+
+                    <h3 id="modal-title" class="text-3xl font-bold text-gray-800"></h3>
+
+                    <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+
+                </div>
+
+                <div id="modal-content" class="space-y-6">
+
+                    <!-- Content will be populated by JavaScript -->
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- About Section -->
+
+    <section class="py-16 bg-gradient-to-r from-orange-600 to-red-600 text-white">
+
+        <div class="container mx-auto px-4 text-center">
+
+            <h3 class="text-4xl font-bold mb-6">Por que escolher os Pastéis do Penedo?</h3>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+
+                <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+
+                    <div class="text-4xl mb-4">⭐</div>
+
+                    <h4 class="text-xl font-semibold mb-2">Qualidade Premium</h4>
+
+                    <p>Ingredientes frescos e massa crocante feita diariamente</p>
+
+                </div>
+
+                <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+
+                    <div class="text-4xl mb-4">🚚</div>
+
+                    <h4 class="text-xl font-semibold mb-2">Delivery Rápido</h4>
+
+                    <p>Entregamos quentinho em toda Penedo e região</p>
+
+                </div>
+
+                <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm">
+
+                    <div class="text-4xl mb-4">❤️</div>
+
+                    <h4 class="text-xl font-semibold mb-2">Feito com Amor</h4>
+
+                    <p>Tradição familiar que passa de geração em geração</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="bg-gray-800 text-white py-8">
+
+        <div class="container mx-auto px-4 text-center">
+
+            <div class="mb-4">
+
+                <h4 class="text-2xl font-bold mb-2">Pastéis do Penedo</h4>
+
+                <p class="text-gray-300">📍 Penedo, Maranguape - CE</p>
+
+                <p class="text-gray-300">📱 (85) 9 9999-9999</p>
+
+            </div>
+
+            <div class="border-t border-gray-700 pt-4">
+
+                <p class="text-gray-400">© 2024 Pastéis do Penedo - Todos os direitos reservados</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        function scrollToMenu() {
+
+            document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+
+        }
+
+        const pastelDetails = {
+
+            'Misto': {
+
+                emoji: '🥟',
+
+                price: 'R$ 8,00',
+
+                description: 'A combinação perfeita! Queijo derretido, presunto saboroso e temperos especiais que fazem a diferença. Uma explosão de sabores em cada mordida!',
+
+                ingredients: ['Queijo mussarela premium', 'Presunto de primeira qualidade', 'Temperos especiais da casa', 'Cebola refogada', 'Massa crocante artesanal'],
+
+                preparation: 'Nosso pastel misto é preparado com ingredientes selecionados. O queijo derrete perfeitamente com o presunto, criando uma combinação irresistível que conquistou Penedo.',
+
+                nutritional: 'Aproximadamente 320 calorias por unidade. Rico em proteínas e cálcio.',
+
+                tips: 'Perfeito para quem quer experimentar o melhor dos dois mundos! Ideal para compartilhar ou como refeição completa.'
+
+            },
+
+            'Frango': {
+
+                emoji: '🐔',
+
+                price: 'R$ 7,50',
+
+                description: 'Frango desfiado temperado com nossa receita secreta, cebola refogada e temperos frescos. Suculento e irresistível!',
+
+                ingredients: ['Frango desfiado fresco', 'Cebola caramelizada', 'Alho dourado', 'Temperos secretos da família', 'Cheiro verde fresco'],
+
+                preparation: 'O frango é cozido lentamente com nossa receita familiar secreta, desfiado na medida certa e temperado com ingredientes frescos que realçam todo o sabor.',
+
+                nutritional: 'Aproximadamente 280 calorias por unidade. Alto teor de proteínas e baixo em gordura.',
+
+                tips: 'Ideal para quem busca uma opção mais leve e saborosa. O frango fica suculento e cheio de sabor!'
+
+            },
+
+            'Queijo': {
+
+                emoji: '🧀',
+
+                price: 'R$ 6,50',
+
+                description: 'Queijo mussarela de primeira qualidade que derrete na boca. Simples, clássico e sempre uma escolha certeira para quem ama queijo!',
+
+                ingredients: ['Queijo mussarela premium', 'Pitada de orégano', 'Massa dourada e crocante'],
+
+                preparation: 'Utilizamos apenas queijo mussarela de primeira qualidade, que derrete uniformemente criando aquela textura cremosa que todos adoram.',
+
+                nutritional: 'Aproximadamente 250 calorias por unidade. Excelente fonte de cálcio e proteínas.',
+
+                tips: 'O clássico que nunca decepciona! Perfeito para crianças e adultos que apreciam a simplicidade do queijo puro.'
+
+            },
+
+            'Carne': {
+
+                emoji: '🥩',
+
+                price: 'R$ 8,50',
+
+                description: 'Carne moída temperada com alho, cebola e nosso blend especial de temperos. Sabor tradicional que nunca sai de moda!',
+
+                ingredients: ['Carne bovina moída fresca', 'Cebola dourada', 'Alho fresco', 'Blend especial de temperos', 'Tomate picado', 'Cheiro verde'],
+
+                preparation: 'A carne é refogada com cebola e alho até ficar no ponto perfeito, temperada com nosso blend especial que é segredo da família há gerações.',
+
+                nutritional: 'Aproximadamente 340 calorias por unidade. Rico em proteínas e ferro.',
+
+                tips: 'O sabor tradicional que conquistou gerações! Ideal para quem aprecia o clássico sabor da carne bem temperada.'
+
+            }
+
+        };
+
+        function showDetails(flavor) {
+
+            const modal = document.getElementById('details-modal');
+
+            const title = document.getElementById('modal-title');
+
+            const content = document.getElementById('modal-content');
+
+            
+
+            const details = pastelDetails[flavor];
+
+            
+
+            title.innerHTML = `${details.emoji} Pastel de ${flavor}`;
+
+            
+
+            content.innerHTML = `
+
+                <div class="text-center mb-6">
+
+                    <div class="text-6xl mb-4">${details.emoji}</div>
+
+                    <div class="text-3xl font-bold text-orange-600">${details.price}</div>
+
+                </div>
+
+                
+
+                <div class="space-y-6">
+
+                    <div>
+
+                        <h4 class="text-xl font-semibold text-gray-800 mb-3">📝 Descrição</h4>
+
+                        <p class="text-gray-600 leading-relaxed">${details.description}</p>
+
+                    </div>
+
+                    
+
+                    <div>
+
+                        <h4 class="text-xl font-semibold text-gray-800 mb-3">🥘 Ingredientes</h4>
+
+                        <ul class="space-y-2">
+
+                            ${details.ingredients.map(ingredient => `<li class="flex items-center text-gray-600"><span class="text-orange-500 mr-2">•</span>${ingredient}</li>`).join('')}
+
+                        </ul>
+
+                    </div>
+
+                    
+
+                    <div>
+
+                        <h4 class="text-xl font-semibold text-gray-800 mb-3">👨‍🍳 Modo de Preparo</h4>
+
+                        <p class="text-gray-600 leading-relaxed">${details.preparation}</p>
+
+                    </div>
+
+                    
+
+                    <div>
+
+                        <h4 class="text-xl font-semibold text-gray-800 mb-3">📊 Informações Nutricionais</h4>
+
+                        <p class="text-gray-600 leading-relaxed">${details.nutritional}</p>
+
+                    </div>
+
+                    
+
+                    <div>
+
+                        <h4 class="text-xl font-semibold text-gray-800 mb-3">💡 Dica do Chef</h4>
+
+                        <p class="text-gray-600 leading-relaxed">${details.tips}</p>
+
+                    </div>
+
+                </div>
+
+                
+
+                <div class="mt-8 p-4 bg-orange-50 rounded-lg border border-orange-200">
+
+                    <p class="text-center text-gray-700">
+
+                        <strong>📍 Venha nos visitar em Penedo, Maranguape!</strong><br>
+
+                        <span class="text-sm">📱 (85) 9 9999-9999 para mais informações</span>
+
+                    </p>
+
+                </div>
+
+            `;
+
+            
+
+            modal.classList.remove('hidden');
+
+            document.body.style.overflow = 'hidden';
+
+        }
+
+        function closeModal() {
+
+            const modal = document.getElementById('details-modal');
+
+            modal.classList.add('hidden');
+
+            document.body.style.overflow = 'auto';
+
+        }
+
+        // Close modal when clicking outside
+
+        document.getElementById('details-modal').addEventListener('click', function(e) {
+
+            if (e.target === this) {
+
+                closeModal();
+
+            }
+
+        });
+
+        // Close modal with Escape key
+
+        document.addEventListener('keydown', function(e) {
+
+            if (e.key === 'Escape') {
+
+                closeModal();
+
+            }
+
+        });
+
+    </script>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97a11a2407f98132',t:'MTc1NzAyNjgxNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</html>
